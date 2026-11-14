@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "name": "Rivers Fresh Foods",
+      "tagline": "Fresh from the delta to your table",
+      "address": "12 Aba Road, Port Harcourt",
+      "phone": "+234 803 000 0001",
+      "email": "info@riversfresh.example",
+      "website": "https://www.riversfreshfoods.example",
+      "image": "rivers-fresh-foods.webp",
+      "membership": 3
+    },
+    {
+      "name": "Garden City Tech Hub",
+      "tagline": "Co-working and IT training for startups",
+      "address": "45 Trans-Amadi Road, Port Harcourt",
+      "phone": "+234 803 000 0002",
+      "email": "hello@gardencitytech.example",
+      "website": "https://www.gardencitytech.example",
+      "image": "garden-city-tech.webp",
+      "membership": 2
+    },
+    {
+      "name": "Bonny Marine Logistics",
+      "tagline": "Reliable shipping across the Niger Delta",
+      "address": "8 Port Harcourt Wharf Road, Port Harcourt",
+      "phone": "+234 803 000 0003",
+      "email": "ops@bonnymarine.example",
+      "website": "https://www.bonnymarine.example",
+      "image": "bonny-marine.webp",
+      "membership": 3
+    },
+    {
+      "name": "Diobu Fabrics and Tailoring",
+      "tagline": "Quality cloth and custom-made fashion",
+      "address": "27 Mile One Market Road, Diobu, Port Harcourt",
+      "phone": "+234 803 000 0004",
+      "email": "orders@diobufabrics.example",
+      "website": "https://www.diobufabrics.example",
+      "image": "diobu-fabrics.webp",
+      "membership": 1
+    },
+    {
+      "name": "Oil City Catering",
+      "tagline": "Events, banquets and daily lunch delivery",
+      "address": "19 Ada George Road, Port Harcourt",
+      "phone": "+234 803 000 0005",
+      "email": "book@oilcitycatering.example",
+      "website": "https://www.oilcitycatering.example",
+      "image": "oil-city-catering.webp",
+      "membership": 2
+    },
+    {
+      "name": "Rumuola Auto Care",
+      "tagline": "Honest repairs and genuine spare parts",
+      "address": "3 Rumuola Road, Port Harcourt",
+      "phone": "+234 803 000 0006",
+      "email": "service@rumuolaauto.example",
+      "website": "https://www.rumuolaauto.example",
+      "image": "rumuola-auto-care.webp",
+      "membership": 1
+    },
+    {
+      "name": "Pearl Dental Clinic",
+      "tagline": "Gentle dental care for the whole family",
+      "address": "60 Old GRA, Port Harcourt",
+      "phone": "+234 803 000 0007",
+      "email": "appointments@pearldental.example",
+      "website": "https://www.pearldental.example",
+      "image": "pearl-dental.webp",
+      "membership": 2
+    },
+    {
+      "name": "Delta Print and Signs",
+      "tagline": "Banners, branding and business printing",
+      "address": "14 Rumuokoro Junction, Port Harcourt",
+      "phone": "+234 803 000 0008",
+      "email": "print@deltaprint.example",
+      "website": "https://www.deltaprint.example",
+      "image": "delta-print.webp",
+      "membership": 1
+    }
+  ]
+}

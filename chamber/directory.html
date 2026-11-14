@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directory | Port Harcourt Chamber of Commerce</title>
+    <meta name="description" content="Browse member businesses of the Port Harcourt Chamber of Commerce.">
+    <meta name="author" content="Ephraim Otikor">
+    <meta property="og:title" content="Port Harcourt Chamber of Commerce Directory">
+    <meta property="og:description" content="Find and connect with member businesses in Port Harcourt.">
+    <meta property="og:image" content="https://spark-khid10.github.io/wdd231/chamber/images/og-image.png">
+    <meta property="og:url" content="https://spark-khid10.github.io/wdd231/chamber/directory.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/directory.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+</head>
+<body>
+    <header>
+    <div class="brand">
+        <img src="images/favicon.svg" alt="Port Harcourt Chamber of Commerce logo" width="48" height="48">
+        <span>Port Harcourt Chamber of Commerce</span>
+    </div>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html" class="active" aria-current="page">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <h1>Directory</h1>
+
+        <div class="view-buttons" role="group" aria-label="Choose layout">
+            <button type="button" id="grid" aria-pressed="true">Grid</button>
+            <button type="button" id="list" aria-pressed="false">List</button>
+        </div>
+
+        <section id="members" class="grid" aria-live="polite"></section>
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <h2>Port Harcourt Chamber of Commerce</h2>
+            <p>10 Example Street, Port Harcourt, Nigeria</p>
+            <p><a href="mailto:info@phcc.example">info@phcc.example</a></p>
+            <p>+234 803 000 0000</p>
+        </div>
+
+        <ul class="social" aria-label="Social media">
+            <li><a href="https://www.youtube.com" aria-label="YouTube">YouTube</a></li>
+            <li><a href="https://www.x.com" aria-label="X">X</a></li>
+            <li><a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+
+        <div class="footer-info">
+            <p>WDD 231 Class Project</p>
+            <p>Ephraim Otikor</p>
+            <p>&copy; <span id="currentyear"></span> Port Harcourt Chamber of Commerce</p>
+            <p>Last modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
