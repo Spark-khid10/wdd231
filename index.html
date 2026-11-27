@@ -3,9 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WDD 231</title><link rel="stylesheet" href="styles/normalize.css">
+    <title>Home | Ephraim Otikor | WDD 231</title>
+    <meta name="description" content="Course home page for Ephraim Otikor, a BYU-Idaho student working toward the Web and Computer Programming certificate.">
+    <meta name="author" content="Ephraim Otikor">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/course.js" defer></script>
 </head>
 <body>
-    <h1>WDD 231 - EPHRAIM</h1>
+    <header>
+        <div class="brand">
+            <img src="images/logo.svg" alt="Ephraim Otikor logo" width="48" height="48">
+            <span>Ephraim Otikor</span>
+        </div>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="chamber/directory.html">Chamber</a></li>
+            <li><a href="final/index.html">Final</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <h1>Home</h1>
+
+    <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <p>My name is Ephraim Otikor, and I am a student at BYU-Idaho working toward the Web and Computer Programming certificate. I am learning to build responsive, accessible websites with HTML, CSS, and JavaScript. I enjoy turning ideas into working pages, and I am excited to keep growing my skills as a developer.</p>
+    </section>
+
+    <section class="goals" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">What I'm working toward</h2>
+        <p>I am currently working towards learning how to fully build responsive webpages and connect APIs.</p>
+    </section>
+
+    <section class="certificate" aria-labelledby="cert-heading">
+        <h2 id="cert-heading">My courses</h2>
+        <div class="filters" role="group" aria-label="Filter courses">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="WDD" aria-pressed="false">WDD</button>
+        <button type="button" data-filter="CSE" aria-pressed="false">CSE</button>
+        </div>
+        <p class="credits" aria-live="polite">Total credits: <strong id="total-credits">0</strong></p>
+        <ul id="course-list"></ul>
+    </section>
+</main>
+    <footer>
+        <ul class="social" aria-label="Social media">
+            <li><a href="https://github.com/Spark-khid10"><img src="images/github.svg" alt="GitHub profile" width="28" height="28"></a></li>
+            <li><a href="https://www.linkedin.com/in/ephraim-otikor-4648b6253"><img src="images/linkedin.svg" alt="LinkedIn profile" width="28" height="28"></a></li>
+            <li><a href="https://www.instagram.com/sparkkhid10"><img src="images/instagram.svg" alt="Instagram profile" width="28" height="28"></a></li>
+            
+        <p>&copy; <span id="currentyear"></span> Ephraim Otikor | Rivers State, Nigeria</p>
+        <p>Last modified: <span id="lastModified"></span></p>
+    </footer>
 </body>
 </html>

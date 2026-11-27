@@ -1,0 +1,213 @@
+/* ---------- Color palette and base ---------- */
+:root {
+  --primary: #1b4d6b;
+  --primary-dark: #123649;
+  --accent: #f2a541;
+  --bg: #f7f9fb;
+  --surface: #ffffff;
+  --border: #c5d2dc;
+  --soft: #e6eef4;
+  --text: #1c2630;
+  --white: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- Header and navigation (small screens) ---------- */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: var(--primary);
+  color: var(--white);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+#menu-button {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.6rem;
+  background: none;
+  border: 2px solid var(--white);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bar {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: var(--white);
+}
+
+#site-nav {
+  display: none;
+  width: 100%;
+}
+
+#site-nav.open {
+  display: block;
+}
+
+#site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#site-nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+}
+
+#site-nav a:hover {
+  background: var(--primary-dark);
+}
+
+#site-nav a.active {
+  font-weight: 700;
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+/* ---------- Main content ---------- */
+main {
+  padding: 1rem;
+}
+
+main h1 {
+  margin: 0 0 1rem;
+  color: var(--primary);
+}
+
+main section {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+main h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+  color: var(--primary);
+}
+
+main p {
+  margin: 0 0 0.75rem;
+}
+
+/* ---------- Course filter buttons ---------- */
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.filters button {
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  font-family: inherit;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: var(--soft);
+}
+
+.filters button[aria-pressed="true"] {
+  color: var(--white);
+  background: var(--primary);
+}
+
+/* ---------- Course cards ---------- */
+#course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#course-list li {
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 6px;
+}
+
+#course-list li.completed {
+  color: var(--white);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+#course-list li.completed::before {
+  content: "\2713\00a0";
+  color: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem 1rem;
+  background: var(--primary);
+  color: var(--white);
+}
+
+footer p {
+  margin: 0;
+}
+
+.social {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social a {
+  display: inline-block;
+  padding: 0.5rem;
+}

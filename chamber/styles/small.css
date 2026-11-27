@@ -91,3 +91,29 @@ footer a { color: var(--white); }
 #members.list .card-body img { display: none; }
 #members.list .card { display: grid; }
 #members.list .card-head { text-align: left; border-bottom: none; }
+
+/* ---------- Footer ---------- */
+footer {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem 1rem;
+  background: var(--primary);
+  color: var(--white);
+}
+
+footer p {
+  margin: 0;
+}
+
+.social {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social a {
+  display: inline-block;
+  padding: 0.5rem;
+}
