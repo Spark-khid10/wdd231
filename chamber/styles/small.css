@@ -51,16 +51,6 @@ main { padding: 1rem; }
 }
 #menu-button .bar { display: block; height: 3px; background: var(--white); border-radius: 2px; }
 
-footer {
-  display: grid;
-  gap: 1.25rem;
-  padding: 1.5rem 1rem;
-  background: var(--primary);
-  color: var(--white);
-}
-footer a { color: var(--white); }
-.social { display: flex; gap: 1rem; list-style: none; padding: 0; }
-
 .view-buttons { display: flex; justify-content: center; gap: 0.75rem; margin: 1rem 0; }
 .view-buttons button {
   min-height: 44px;
@@ -76,8 +66,8 @@ footer a { color: var(--white); }
 
 #members { display: grid; gap: 1rem; }
 
-.card { background: var(--white); border: 1px solid #c9d3cf; border-radius: 8px; overflow: hidden; }
-.card-head { padding: 0.75rem 1rem; text-align: center; background: #e3ebe7; border-bottom: 1px solid #c9d3cf; }
+.card { background: var(--white); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.card-head { padding: 0.75rem 1rem; text-align: center; background: #e3ebe7; border-bottom: 1px solid var(--line); }
 .card-head h2 { font-size: 1.25rem; }
 .tagline { font-size: 0.9rem; }
 .card-body { display: flex; gap: 1rem; padding: 1rem; }
@@ -105,6 +95,10 @@ footer {
 
 footer p {
   margin: 0;
+}
+
+footer a {
+  color: var(--white);
 }
 
 .social {
