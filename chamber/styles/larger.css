@@ -10,6 +10,10 @@
   #members.list .card { grid-template-columns: 1fr 2fr; align-items: center; }
   #members.list .card-head { border-bottom: none; border-right: 1px solid #c9d3cf; }
   main { max-width: 72rem; margin: 0 auto; }
+  .join-layout { grid-template-columns: 3fr 2fr; align-items: start; }
+  dl { display: grid; grid-template-columns: 13rem 1fr; }
+  dt { margin-top: 0; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  dd { padding: 0.5rem 0; }
 }
 
 @media (min-width: 70em) {
