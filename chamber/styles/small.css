@@ -246,3 +246,71 @@ dd {
   overflow-wrap: anywhere;
   border-bottom: 1px solid var(--line);
 }
+
+/* ---------- Discover page ---------- */
+.places {
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+.places .card1 { grid-area: card1; }
+.places .card2 { grid-area: card2; }
+.places .card3 { grid-area: card3; }
+.places .card4 { grid-area: card4; }
+.places .card5 { grid-area: card5; }
+.places .card6 { grid-area: card6; }
+.places .card7 { grid-area: card7; }
+.places .card8 { grid-area: card8; }
+
+.places .card {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+  padding: 1rem;
+}
+.places h2 { font-size: 1.25rem; }
+.places figure { margin: 0; }
+.places img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.places address { font-style: normal; font-weight: bold; overflow-wrap: anywhere; }
+.places p { margin: 0; }
+
+.places button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  font: inherit;
+  font-weight: bold;
+  color: var(--white);
+  background: var(--primary);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.places button:hover { background: var(--primary-dark); }
+.places button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.visit-message {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  color: var(--primary-dark);
+  background: #e3ebe7;
+  border-left: 8px solid var(--accent);
+  border-radius: 6px;
+}
