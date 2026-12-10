@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Breed Hub | Find the Right Chicken Breed</title>
+    <meta name="description" content="Chicken Breed Hub helps beginner farmers explore chicken breeds, compare egg production and temperament, and request guidance.">
+    <meta name="author" content="Ephraim Otikor">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chicken Breed Hub">
+    <meta property="og:description" content="Explore chicken breeds, compare egg production and temperament, and find the right breed for your farm.">
+    <meta property="og:url" content="https://spark-khid10.github.io/wdd231/final/">
+    <meta property="og:image" content="https://spark-khid10.github.io/wdd231/final/images/rhode-island-red.webp">
+    <meta property="og:image:alt" content="A Rhode Island Red hen">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Chicken Breed Hub logo" width="48" height="48">
+            <span>Chicken Breed Hub</span>
+        </div>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="breeds.html">Breeds</a></li>
+                <li><a href="guidance.html">Guidance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Find the Right Chicken Breed</h1>
+            <p>Chicken Breed Hub helps beginner farmers explore chicken breeds, compare how many eggs they lay and how they behave, and decide which one suits their farm.</p>
+            <a class="button" href="breeds.html">Browse the breeds</a>
+        </section>
+
+        <section class="features" aria-labelledby="features-heading">
+            <h2 id="features-heading">What you can do here</h2>
+            <div class="feature-grid">
+                <article>
+                    <h3>Explore the directory</h3>
+                    <p>Browse fifteen chicken breeds, each with its egg production, growth rate, temperament, and climate needs.</p>
+                    <a href="breeds.html">See all breeds</a>
+                </article>
+                <article>
+                    <h3>Filter by purpose</h3>
+                    <p>Narrow the list to breeds raised for eggs, for meat, or for both, so you only see what fits your plans.</p>
+                    <a href="breeds.html">Try the filters</a>
+                </article>
+                <article>
+                    <h3>Ask for guidance</h3>
+                    <p>Share your experience and what you want from your birds, and send a request for breed advice.</p>
+                    <a href="guidance.html">Request guidance</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="glance" aria-labelledby="glance-heading">
+            <h2 id="glance-heading">What each breed card tells you</h2>
+            <ul>
+                <li><strong>Egg production:</strong> the average number of eggs a hen lays in a year.</li>
+                <li><strong>Growth rate:</strong> how quickly the bird reaches maturity.</li>
+                <li><strong>Temperament:</strong> how calm or active the bird is.</li>
+                <li><strong>Climate:</strong> whether it copes best with heat, cold, or a mix of conditions.</li>
+            </ul>
+            <p>Select a breed to see its appearance, feeding, and care details.</p>
+        </section>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#">Project demo video</a></li>
+        </ul>
+        <p>&copy; <span id="currentyear"></span> Ephraim Otikor | Chicken Breed Hub</p>
+    </footer>
+</body>
+</html>

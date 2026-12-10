@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Breed Guidance | Chicken Breed Hub</title>
+    <meta name="description" content="Tell Chicken Breed Hub about your farming experience and goals to request guidance on choosing the right chicken breed.">
+    <meta name="author" content="Ephraim Otikor">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Request Breed Guidance | Chicken Breed Hub">
+    <meta property="og:description" content="Share your experience and goals to request guidance on choosing a chicken breed.">
+    <meta property="og:url" content="https://spark-khid10.github.io/wdd231/final/guidance.html">
+    <meta property="og:image" content="https://spark-khid10.github.io/wdd231/final/images/rhode-island-red.webp">
+    <meta property="og:image:alt" content="A Rhode Island Red hen">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Chicken Breed Hub logo" width="48" height="48">
+            <span>Chicken Breed Hub</span>
+        </div>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="breeds.html">Breeds</a></li>
+                <li><a href="guidance.html" class="active" aria-current="page">Guidance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="page-title">Request Breed Guidance</h1>
+
+        <div class="guidance-layout">
+            <section class="guidance-intro" aria-labelledby="intro-heading">
+                <h2 id="intro-heading">Not sure which breed to choose?</h2>
+                <p>Tell us a little about your farming experience and what you want from your chickens, and describe what you would like advice on.</p>
+                <p>Choosing between eggs, meat, or both is the biggest decision for a new keeper. The breed directory can help you compare your options while you decide.</p>
+                <a href="breeds.html">Browse the breed directory</a>
+            </section>
+
+            <form action="thanks.html" method="get">
+                <p class="form-note">All fields are required.</p>
+
+                <div class="form-field">
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="experience">Farming experience</label>
+                    <select id="experience" name="experience" required>
+                        <option value="" selected disabled>Choose your experience</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="experienced">Experienced</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="purpose">Farming purpose</label>
+                    <select id="purpose" name="purpose" required>
+                        <option value="" selected disabled>Choose your purpose</option>
+                        <option value="eggs">Egg production</option>
+                        <option value="meat">Meat production</option>
+                        <option value="dual">Both meat and eggs</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Your question or needs</label>
+                    <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Request guidance</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#">Project demo video</a></li>
+        </ul>
+        <p>&copy; <span id="currentyear"></span> Ephraim Otikor | Chicken Breed Hub</p>
+    </footer>
+</body>
+</html>

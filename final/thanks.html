@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Received | Chicken Breed Hub</title>
+    <meta name="description" content="A summary of the guidance request you submitted to Chicken Breed Hub.">
+    <meta name="author" content="Ephraim Otikor">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Request Received | Chicken Breed Hub">
+    <meta property="og:description" content="A summary of the guidance request you submitted to Chicken Breed Hub.">
+    <meta property="og:url" content="https://spark-khid10.github.io/wdd231/final/thanks.html">
+    <meta property="og:image" content="https://spark-khid10.github.io/wdd231/final/images/rhode-island-red.webp">
+    <meta property="og:image:alt" content="A Rhode Island Red hen">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/thanks.js"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Chicken Breed Hub logo" width="48" height="48">
+            <span>Chicken Breed Hub</span>
+        </div>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="breeds.html">Breeds</a></li>
+                <li><a href="guidance.html">Guidance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="thanks" aria-labelledby="thanks-heading">
+            <h1 id="thanks-heading">Thank you for your request</h1>
+            <p id="thanks-message">Here is a summary of what you submitted.</p>
+            <dl id="results"></dl>
+            <p class="form-note">Chicken Breed Hub is a student project, so this summary is shown on screen and is not sent by email.</p>
+            <a href="guidance.html">Back to the guidance form</a>
+        </section>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#">Project demo video</a></li>
+        </ul>
+        <p>&copy; <span id="currentyear"></span> Ephraim Otikor | Chicken Breed Hub</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Breeds Directory | Chicken Breed Hub</title>
+    <meta name="description" content="Browse fifteen chicken breeds and filter them by purpose. Compare egg production, growth rate, temperament, and climate, then open a breed for care details.">
+    <meta name="author" content="Ephraim Otikor">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chicken Breeds Directory | Chicken Breed Hub">
+    <meta property="og:description" content="Browse and filter fifteen chicken breeds by egg production, growth rate, temperament, and climate.">
+    <meta property="og:url" content="https://spark-khid10.github.io/wdd231/final/breeds.html">
+    <meta property="og:image" content="https://spark-khid10.github.io/wdd231/final/images/rhode-island-red.webp">
+    <meta property="og:image:alt" content="A Rhode Island Red hen">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/breeds.js"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Chicken Breed Hub logo" width="48" height="48">
+            <span>Chicken Breed Hub</span>
+        </div>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="breeds.html" class="active" aria-current="page">Breeds</a></li>
+                <li><a href="guidance.html">Guidance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="page-title">Chicken Breeds Directory</h1>
+        <p class="page-intro">Filter the breeds by what you want from your birds, then select a breed to see its appearance and care needs.</p>
+
+        <div class="filters" role="group" aria-label="Filter breeds by purpose">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="eggs" aria-pressed="false">Eggs</button>
+            <button type="button" data-filter="meat" aria-pressed="false">Meat</button>
+            <button type="button" data-filter="dual" aria-pressed="false">Dual-purpose</button>
+        </div>
+
+        <p id="status" class="summary" aria-live="polite">Loading breeds...</p>
+        <p id="favorite-count" class="summary"></p>
+
+        <ul id="breed-list"></ul>
+
+        <dialog id="breed-dialog" aria-labelledby="dialog-title">
+            <div id="dialog-content"></div>
+            <button type="button" id="close-dialog">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#">Project demo video</a></li>
+        </ul>
+        <p>&copy; <span id="currentyear"></span> Ephraim Otikor | Chicken Breed Hub</p>
+    </footer>
+</body>
+</html>
